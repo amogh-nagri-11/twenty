@@ -68,6 +68,7 @@ export class GraphqlQuerySelectedFieldsRelationParser {
 
     accumulator.select[fieldKey] = {
       id: true,
+      deletedAt: true,
       ...relationAccumulator.select,
     };
     accumulator.relations[fieldKey] = relationAccumulator.relations;
